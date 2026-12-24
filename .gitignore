@@ -1,0 +1,6 @@
+quadros/
+*.ppm
+*.csv
+video_mapa
+mapa.mp4
+.DS_Store
